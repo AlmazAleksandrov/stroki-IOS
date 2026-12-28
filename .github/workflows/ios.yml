@@ -30,7 +30,7 @@ jobs:
           app=build/Build/Products/Debug-iphonesimulator/Stroki.app
           xcrun simctl install "$device" "$app"
           xcrun simctl launch "$device" ru.stroki.reader
-          sleep 12
+          sleep 18
           xcrun simctl io "$device" screenshot Home.png
           xcrun simctl spawn "$device" launchctl list | grep ru.stroki.reader
       - uses: actions/upload-artifact@v6
