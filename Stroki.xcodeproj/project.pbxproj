@@ -1,0 +1,443 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		017657A621B44D3475D6E3FC /* author7.png in Resources */ = {isa = PBXBuildFile; fileRef = 9AB6747530213084D0AB77F6 /* author7.png */; };
+		049200A69FA52F396C051054 /* author1.png in Resources */ = {isa = PBXBuildFile; fileRef = C209B84D5EBE4948A469404A /* author1.png */; };
+		04D46E6EA3157FDC17741015 /* author14.png in Resources */ = {isa = PBXBuildFile; fileRef = CF976C4DDD2D3212E266F427 /* author14.png */; };
+		07D549EF616EB4788ACA3D48 /* league5.png in Resources */ = {isa = PBXBuildFile; fileRef = 4D59E4A795830AC22E8FC5C8 /* league5.png */; };
+		142F9966EC4898753EA86BBE /* author2.png in Resources */ = {isa = PBXBuildFile; fileRef = B6D471ECC4AC7920AA4B267E /* author2.png */; };
+		2870A5F31EEC540FCC0B14B4 /* author9.png in Resources */ = {isa = PBXBuildFile; fileRef = 12255C6D4265277C49A66637 /* author9.png */; };
+		2EFEB3949B7F93556BC43D69 /* league4.png in Resources */ = {isa = PBXBuildFile; fileRef = B5169C3E8FC94BBC151FB6C7 /* league4.png */; };
+		3E4753F0009A5F9F686E881B /* Profile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18C20BA54F2396D67FD38461 /* Profile.swift */; };
+		40CB2AC50279014262BA8ED3 /* author13.png in Resources */ = {isa = PBXBuildFile; fileRef = CA1DF04955E4EBF6CD096D02 /* author13.png */; };
+		4539197388CD2401CC119B2D /* author18.png in Resources */ = {isa = PBXBuildFile; fileRef = 392D627FF5ED9E587873276A /* author18.png */; };
+		4D5C6BE1F48C5D6C25A4C296 /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E1DFFF0C1A2ECA72818147F /* App.swift */; };
+		589197238A3EDA3FCFEB67D5 /* author8.png in Resources */ = {isa = PBXBuildFile; fileRef = 45701EBE2D6E0DACE513AD0D /* author8.png */; };
+		5FE307359E2D84D58021197E /* Browse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78A0DD84227E07ABAFA891B2 /* Browse.swift */; };
+		6D311D74826D0F9F9F15ABD3 /* league0.png in Resources */ = {isa = PBXBuildFile; fileRef = F9E72A6F083FDEB3E4A2B938 /* league0.png */; };
+		71E5DC32D0E11CEECC985222 /* NOTICE.txt in Resources */ = {isa = PBXBuildFile; fileRef = FCD5C9C76AEB5079911D4186 /* NOTICE.txt */; };
+		76C09D71C4B22919962E3E1A /* author4.png in Resources */ = {isa = PBXBuildFile; fileRef = E82E7029035DEC7B2C4C73E3 /* author4.png */; };
+		76F490A82597D8433BC95DE0 /* league1.png in Resources */ = {isa = PBXBuildFile; fileRef = 95A55A5197DD05312672F670 /* league1.png */; };
+		7AA9204D397E0303E8F2758F /* author0.png in Resources */ = {isa = PBXBuildFile; fileRef = CF6A35F8E2BF16BA9CF70C39 /* author0.png */; };
+		80015A669B2DC8C70995CEC1 /* author6.png in Resources */ = {isa = PBXBuildFile; fileRef = D354D8E8632F0FB0F0303384 /* author6.png */; };
+		808B97F0E7158B11C3268131 /* top.json in Resources */ = {isa = PBXBuildFile; fileRef = 8B63C5C76DD0B5B225CF85D5 /* top.json */; };
+		83D20621C4FB225854A10053 /* author15.png in Resources */ = {isa = PBXBuildFile; fileRef = CDFC3146D9BB5F4D875C46FF /* author15.png */; };
+		8D192BFC383B987A7E01AEE9 /* league3.png in Resources */ = {isa = PBXBuildFile; fileRef = F140F01484E74E96BACAD614 /* league3.png */; };
+		9406D3D923D9D78BCC8A2353 /* league2.png in Resources */ = {isa = PBXBuildFile; fileRef = E0873B080E57F7393DE3A780 /* league2.png */; };
+		94D749A49D0F0356302213D2 /* author3.png in Resources */ = {isa = PBXBuildFile; fileRef = 050F6A2AD09FFB7D3229B38A /* author3.png */; };
+		9A1EEE61A2CDD4F2786491C4 /* author5.png in Resources */ = {isa = PBXBuildFile; fileRef = 3FADD210E0A0506738AA6255 /* author5.png */; };
+		B1A2271A5739A0502C76D7C3 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9CA7662537F74F7BDC85942 /* Models.swift */; };
+		B36D58C5DA02B4D71AE2BF36 /* PoetryCorpus-LICENSE.txt in Resources */ = {isa = PBXBuildFile; fileRef = F3374C46067953907237DB19 /* PoetryCorpus-LICENSE.txt */; };
+		B4C6516FF40A64D50892052B /* Reader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20040826903B11FA18AA4259 /* Reader.swift */; };
+		B68C559B178005A969C8B369 /* author19.png in Resources */ = {isa = PBXBuildFile; fileRef = 612DE9DA4242665ABFF66C26 /* author19.png */; };
+		C4664236FE9AE60FF4ED3887 /* author16.png in Resources */ = {isa = PBXBuildFile; fileRef = 9F1FAB4903F8A9B9396C4E7F /* author16.png */; };
+		C64A8149D4398625BE9E740E /* author17.png in Resources */ = {isa = PBXBuildFile; fileRef = D0BDE2E29DE095FCA0EAB56B /* author17.png */; };
+		D0A775BDE101736F07804107 /* author11.png in Resources */ = {isa = PBXBuildFile; fileRef = 4FEA27A4B89D9919EFD713C2 /* author11.png */; };
+		D24AE9A8DF23C7C301DEF99E /* catalog.json in Resources */ = {isa = PBXBuildFile; fileRef = 48B1CDFAA1D743B9F8EFCD33 /* catalog.json */; };
+		D706739664C876D7F84713C4 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6CF4FD9EE616679777BE87C8 /* Assets.xcassets */; };
+		DE1D92002173A290E8A9252A /* author10.png in Resources */ = {isa = PBXBuildFile; fileRef = 048EC884F12811D8804449FC /* author10.png */; };
+		F6F160831335611B512221BA /* author12.png in Resources */ = {isa = PBXBuildFile; fileRef = 77BA0F23BA6EF9EEDF1AD0AB /* author12.png */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		048EC884F12811D8804449FC /* author10.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = author10.png; sourceTree = "<group>"; };
+		050F6A2AD09FFB7D3229B38A /* author3.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = author3.png; sourceTree = "<group>"; };
+		12255C6D4265277C49A66637 /* author9.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = author9.png; sourceTree = "<group>"; };
+		18C20BA54F2396D67FD38461 /* Profile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Profile.swift; sourceTree = "<group>"; };
+		20040826903B11FA18AA4259 /* Reader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Reader.swift; sourceTree = "<group>"; };
+		392D627FF5ED9E587873276A /* author18.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = author18.png; sourceTree = "<group>"; };
+		3FADD210E0A0506738AA6255 /* author5.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = author5.png; sourceTree = "<group>"; };
+		45701EBE2D6E0DACE513AD0D /* author8.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = author8.png; sourceTree = "<group>"; };
+		4728F2C9018F9867F73CD201 /* Stroki.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Stroki.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		48B1CDFAA1D743B9F8EFCD33 /* catalog.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = catalog.json; sourceTree = "<group>"; };
+		4D59E4A795830AC22E8FC5C8 /* league5.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = league5.png; sourceTree = "<group>"; };
+		4FEA27A4B89D9919EFD713C2 /* author11.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = author11.png; sourceTree = "<group>"; };
+		612DE9DA4242665ABFF66C26 /* author19.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = author19.png; sourceTree = "<group>"; };
+		6CF4FD9EE616679777BE87C8 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		77BA0F23BA6EF9EEDF1AD0AB /* author12.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = author12.png; sourceTree = "<group>"; };
+		78A0DD84227E07ABAFA891B2 /* Browse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Browse.swift; sourceTree = "<group>"; };
+		8B63C5C76DD0B5B225CF85D5 /* top.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = top.json; sourceTree = "<group>"; };
+		8E1DFFF0C1A2ECA72818147F /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+		95A55A5197DD05312672F670 /* league1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = league1.png; sourceTree = "<group>"; };
+		9AB6747530213084D0AB77F6 /* author7.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = author7.png; sourceTree = "<group>"; };
+		9F1FAB4903F8A9B9396C4E7F /* author16.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = author16.png; sourceTree = "<group>"; };
+		B5169C3E8FC94BBC151FB6C7 /* league4.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = league4.png; sourceTree = "<group>"; };
+		B6D471ECC4AC7920AA4B267E /* author2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = author2.png; sourceTree = "<group>"; };
+		B9CA7662537F74F7BDC85942 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		C209B84D5EBE4948A469404A /* author1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = author1.png; sourceTree = "<group>"; };
+		CA1DF04955E4EBF6CD096D02 /* author13.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = author13.png; sourceTree = "<group>"; };
+		CDFC3146D9BB5F4D875C46FF /* author15.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = author15.png; sourceTree = "<group>"; };
+		CF6A35F8E2BF16BA9CF70C39 /* author0.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = author0.png; sourceTree = "<group>"; };
+		CF976C4DDD2D3212E266F427 /* author14.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = author14.png; sourceTree = "<group>"; };
+		D0BDE2E29DE095FCA0EAB56B /* author17.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = author17.png; sourceTree = "<group>"; };
+		D354D8E8632F0FB0F0303384 /* author6.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = author6.png; sourceTree = "<group>"; };
+		E0873B080E57F7393DE3A780 /* league2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = league2.png; sourceTree = "<group>"; };
+		E82E7029035DEC7B2C4C73E3 /* author4.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = author4.png; sourceTree = "<group>"; };
+		F140F01484E74E96BACAD614 /* league3.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = league3.png; sourceTree = "<group>"; };
+		F3374C46067953907237DB19 /* PoetryCorpus-LICENSE.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "PoetryCorpus-LICENSE.txt"; sourceTree = "<group>"; };
+		F9E72A6F083FDEB3E4A2B938 /* league0.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = league0.png; sourceTree = "<group>"; };
+		FCD5C9C76AEB5079911D4186 /* NOTICE.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = NOTICE.txt; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		631C4B82A14534EA75F44A1C = {
+			isa = PBXGroup;
+			children = (
+				CAEE669AA27CB03818B6F511 /* Stroki */,
+				F768CA7E07301C2E5C7E9EB6 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CAEE669AA27CB03818B6F511 /* Stroki */ = {
+			isa = PBXGroup;
+			children = (
+				8E1DFFF0C1A2ECA72818147F /* App.swift */,
+				6CF4FD9EE616679777BE87C8 /* Assets.xcassets */,
+				CF6A35F8E2BF16BA9CF70C39 /* author0.png */,
+				C209B84D5EBE4948A469404A /* author1.png */,
+				B6D471ECC4AC7920AA4B267E /* author2.png */,
+				050F6A2AD09FFB7D3229B38A /* author3.png */,
+				E82E7029035DEC7B2C4C73E3 /* author4.png */,
+				3FADD210E0A0506738AA6255 /* author5.png */,
+				D354D8E8632F0FB0F0303384 /* author6.png */,
+				9AB6747530213084D0AB77F6 /* author7.png */,
+				45701EBE2D6E0DACE513AD0D /* author8.png */,
+				12255C6D4265277C49A66637 /* author9.png */,
+				048EC884F12811D8804449FC /* author10.png */,
+				4FEA27A4B89D9919EFD713C2 /* author11.png */,
+				77BA0F23BA6EF9EEDF1AD0AB /* author12.png */,
+				CA1DF04955E4EBF6CD096D02 /* author13.png */,
+				CF976C4DDD2D3212E266F427 /* author14.png */,
+				CDFC3146D9BB5F4D875C46FF /* author15.png */,
+				9F1FAB4903F8A9B9396C4E7F /* author16.png */,
+				D0BDE2E29DE095FCA0EAB56B /* author17.png */,
+				392D627FF5ED9E587873276A /* author18.png */,
+				612DE9DA4242665ABFF66C26 /* author19.png */,
+				78A0DD84227E07ABAFA891B2 /* Browse.swift */,
+				48B1CDFAA1D743B9F8EFCD33 /* catalog.json */,
+				F9E72A6F083FDEB3E4A2B938 /* league0.png */,
+				95A55A5197DD05312672F670 /* league1.png */,
+				E0873B080E57F7393DE3A780 /* league2.png */,
+				F140F01484E74E96BACAD614 /* league3.png */,
+				B5169C3E8FC94BBC151FB6C7 /* league4.png */,
+				4D59E4A795830AC22E8FC5C8 /* league5.png */,
+				B9CA7662537F74F7BDC85942 /* Models.swift */,
+				FCD5C9C76AEB5079911D4186 /* NOTICE.txt */,
+				F3374C46067953907237DB19 /* PoetryCorpus-LICENSE.txt */,
+				18C20BA54F2396D67FD38461 /* Profile.swift */,
+				20040826903B11FA18AA4259 /* Reader.swift */,
+				8B63C5C76DD0B5B225CF85D5 /* top.json */,
+			);
+			path = Stroki;
+			sourceTree = "<group>";
+		};
+		F768CA7E07301C2E5C7E9EB6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4728F2C9018F9867F73CD201 /* Stroki.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FD8582D9F262EB86055B4737 /* Stroki */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3ACA7EC5B02CB69DE173C735 /* Build configuration list for PBXNativeTarget "Stroki" */;
+			buildPhases = (
+				F35916242BC2D5C1FF2AFF2A /* Sources */,
+				763A2D5E565EAE91A2A9CAC4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Stroki;
+			packageProductDependencies = (
+			);
+			productName = Stroki;
+			productReference = 4728F2C9018F9867F73CD201 /* Stroki.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A1D9FD703D9A4B2693FB68D8 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = E30C46ABEA1D37CFD2F34EA1 /* Build configuration list for PBXProject "Stroki" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 631C4B82A14534EA75F44A1C;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F768CA7E07301C2E5C7E9EB6 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FD8582D9F262EB86055B4737 /* Stroki */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		763A2D5E565EAE91A2A9CAC4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D706739664C876D7F84713C4 /* Assets.xcassets in Resources */,
+				71E5DC32D0E11CEECC985222 /* NOTICE.txt in Resources */,
+				B36D58C5DA02B4D71AE2BF36 /* PoetryCorpus-LICENSE.txt in Resources */,
+				7AA9204D397E0303E8F2758F /* author0.png in Resources */,
+				049200A69FA52F396C051054 /* author1.png in Resources */,
+				DE1D92002173A290E8A9252A /* author10.png in Resources */,
+				D0A775BDE101736F07804107 /* author11.png in Resources */,
+				F6F160831335611B512221BA /* author12.png in Resources */,
+				40CB2AC50279014262BA8ED3 /* author13.png in Resources */,
+				04D46E6EA3157FDC17741015 /* author14.png in Resources */,
+				83D20621C4FB225854A10053 /* author15.png in Resources */,
+				C4664236FE9AE60FF4ED3887 /* author16.png in Resources */,
+				C64A8149D4398625BE9E740E /* author17.png in Resources */,
+				4539197388CD2401CC119B2D /* author18.png in Resources */,
+				B68C559B178005A969C8B369 /* author19.png in Resources */,
+				142F9966EC4898753EA86BBE /* author2.png in Resources */,
+				94D749A49D0F0356302213D2 /* author3.png in Resources */,
+				76C09D71C4B22919962E3E1A /* author4.png in Resources */,
+				9A1EEE61A2CDD4F2786491C4 /* author5.png in Resources */,
+				80015A669B2DC8C70995CEC1 /* author6.png in Resources */,
+				017657A621B44D3475D6E3FC /* author7.png in Resources */,
+				589197238A3EDA3FCFEB67D5 /* author8.png in Resources */,
+				2870A5F31EEC540FCC0B14B4 /* author9.png in Resources */,
+				D24AE9A8DF23C7C301DEF99E /* catalog.json in Resources */,
+				6D311D74826D0F9F9F15ABD3 /* league0.png in Resources */,
+				76F490A82597D8433BC95DE0 /* league1.png in Resources */,
+				9406D3D923D9D78BCC8A2353 /* league2.png in Resources */,
+				8D192BFC383B987A7E01AEE9 /* league3.png in Resources */,
+				2EFEB3949B7F93556BC43D69 /* league4.png in Resources */,
+				07D549EF616EB4788ACA3D48 /* league5.png in Resources */,
+				808B97F0E7158B11C3268131 /* top.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F35916242BC2D5C1FF2AFF2A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4D5C6BE1F48C5D6C25A4C296 /* App.swift in Sources */,
+				5FE307359E2D84D58021197E /* Browse.swift in Sources */,
+				B1A2271A5739A0502C76D7C3 /* Models.swift in Sources */,
+				3E4753F0009A5F9F686E881B /* Profile.swift in Sources */,
+				B4C6516FF40A64D50892052B /* Reader.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		3492068392D1E29F00A8CA32 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Строки";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ru.stroki.reader;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		9894237E75B95A65BA239940 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.2.1;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		C8BF8C48270010E52649026E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.2.1;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		F0745694BC45CB666DAF6712 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Строки";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ru.stroki.reader;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3ACA7EC5B02CB69DE173C735 /* Build configuration list for PBXNativeTarget "Stroki" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F0745694BC45CB666DAF6712 /* Debug */,
+				3492068392D1E29F00A8CA32 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E30C46ABEA1D37CFD2F34EA1 /* Build configuration list for PBXProject "Stroki" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9894237E75B95A65BA239940 /* Debug */,
+				C8BF8C48270010E52649026E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A1D9FD703D9A4B2693FB68D8 /* Project object */;
+}

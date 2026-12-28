@@ -4,11 +4,7 @@
 
 ## Сборка
 
-На Mac с Xcode 16 или новее установите XcodeGen через Homebrew и выполните в корне проекта
-
-    brew install xcodegen
-    xcodegen generate
-    open Stroki.xcodeproj
+На Mac с Xcode 16 или новее откройте Stroki.xcodeproj. Для повторной генерации проекта при добавлении файлов можно использовать XcodeGen и project.yml.
 
 Выберите симулятор iPhone и нажмите Run. Для запуска на своём iPhone выберите Apple ID в Xcode, в Signing & Capabilities задайте Team и уникальный Bundle Identifier. Подключите iPhone, включите режим разработчика и выберите устройство для запуска.
 
